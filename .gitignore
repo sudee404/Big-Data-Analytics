@@ -1,0 +1,10 @@
+/${system:java.io.tmpdir}
+/.python-version
+/.venv
+/apache-hive-4.0.1-bin.tar.gz
+/artifacts
+/derby.log
+/hadoop-3.3.6.tar.gz
+/metastore_db
+/spark-warehouse
+/data/UNSW-NB15.csv
